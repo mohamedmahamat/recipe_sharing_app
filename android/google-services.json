@@ -1,0 +1,82 @@
+{
+  "project_info": {
+    "project_number": "760486749966",
+    "project_id": "moha-5810",
+    "storage_bucket": "moha-5810.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760486749966:android:9eecf955dba5bc1f8bd95f",
+        "android_client_info": {
+          "package_name": "com.example.recipe_sharing_app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "760486749966-97v3ld4m6d1uds72divndmk4e70mqacv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm2SBd-fT2-F82lgoyAsz2ssh7ZMffhs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "760486749966-97v3ld4m6d1uds72divndmk4e70mqacv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "760486749966-04hm0pl53stck9pfl4tbi7se5n7hi1eb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.recipeSharingApp"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:760486749966:android:e00b0cb982e76d9d8bd95f",
+        "android_client_info": {
+          "package_name": "com.google.firebase.presents.demo"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "760486749966-97v3ld4m6d1uds72divndmk4e70mqacv.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDm2SBd-fT2-F82lgoyAsz2ssh7ZMffhs8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "760486749966-97v3ld4m6d1uds72divndmk4e70mqacv.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "760486749966-04hm0pl53stck9pfl4tbi7se5n7hi1eb.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.recipeSharingApp"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
